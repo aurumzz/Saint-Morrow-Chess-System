@@ -1,6 +1,6 @@
 # Saint Morrow · Multiplayer chess
 
-Roblox Luau · [Watch the game demo](https://www.youtube.com/watch?v=vF9i2-_gLQs) · [View my portfolio](https://aurumzdev.carrd.co)
+Roblox Luau · [Watch the chess demo at 1:17](https://www.youtube.com/watch?v=vF9i2-_gLQs&t=77s) · [View my portfolio](https://aurumzdev.carrd.co)
 
 The demo shows only the first few moves of a chess match. Click any script name below to read its full source. For rules that come up later in a game, including pawn promotion and checkmate, start with [TableRules](TableRules.luau).
 
